@@ -9,13 +9,16 @@ Below is the screenshot of output of Task-1
 
 *Task-2*
 Add embedding layer to the model, did you experience any improvement?
+<br>
+
 After adding the embedded layer and flatten, the accurancy is slightly increased which can be encountered below.
 
 ![](https://github.com/Boyapatiramya/python-programming/blob/master/DeepLearning_Lesson3/task2.png?raw=true)
 
 *Task-3*
 Apply the code on 20_newsgroup data set
-In this task3, i have imported the dataset rather than reading the file.
+<br>
+In this task3, i have imported the dataset rather than reading the file. In the dense layer since they are 20 categorical classes, so the output for the last dense layer is given as 20
 
 ![](https://github.com/Boyapatiramya/python-programming/blob/master/DeepLearning_Lesson3/task3.png?raw=true)
 
